@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Illya&#x27;s blog</title>
+    <link href="https://inokhrin.github.io/publii_test/feed.xml" rel="self" />
+    <link href="https://inokhrin.github.io/publii_test" />
+    <updated>2025-11-07T15:12:50-08:00</updated>
+    <author>
+        <name>Illya Nokhrin</name>
+    </author>
+    <id>https://inokhrin.github.io/publii_test</id>
+
+    <entry>
+        <title>Test post #2</title>
+        <author>
+            <name>Illya Nokhrin</name>
+        </author>
+        <link href="https://inokhrin.github.io/publii_test/test-post-2.html"/>
+        <id>https://inokhrin.github.io/publii_test/test-post-2.html</id>
+
+        <updated>2025-11-07T14:58:08-08:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Another Test! This is another test!
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                
+    <h2 id="another-test">
+      Another Test!
+    </h2>
+
+  <p>
+    This is another test!
+  </p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Hello!</title>
+        <author>
+            <name>Illya Nokhrin</name>
+        </author>
+        <link href="https://inokhrin.github.io/publii_test/hello.html"/>
+        <id>https://inokhrin.github.io/publii_test/hello.html</id>
+
+        <updated>2025-11-07T14:50:27-08:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    This is a test post!! Test post text!&nbsp;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                
+    <h2 id="this-is-a-test-post">
+      This is a test post!!
+    </h2>
+
+  <p>
+    Test post text!&nbsp;<br><br>
+  </p>
+            ]]>
+        </content>
+    </entry>
+</feed>

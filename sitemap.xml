@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://inokhrin.github.io/publii_test/sitemap.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url>
+<loc>https://inokhrin.github.io/publii_test/</loc>
+</url>
+<url>
+<loc>https://inokhrin.github.io/publii_test/hello-2.html</loc>
+<lastmod>2025-11-07T14:56:48-08:00</lastmod>
+</url>
+<url>
+<loc>https://inokhrin.github.io/publii_test/hello.html</loc>
+<lastmod>2025-11-07T14:50:27-08:00</lastmod>
+</url>
+<url>
+<loc>https://inokhrin.github.io/publii_test/test-post-2.html</loc>
+<lastmod>2025-11-07T15:12:50-08:00</lastmod>
+</url>
+</urlset>
